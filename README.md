@@ -7,7 +7,7 @@ Make editable openDAW projects with a repository agent, a command line, or a loc
 Use Node 22.15+ with npm on macOS or Linux. Development and audio tests used Apple Silicon and Node 22. Run from the repository root.
 
 ```sh
-git clone https://github.com/polinom/FunFlow-openDAW.git FunFlow
+git clone https://github.com/polinom/FunFlowComposer.git FunFlow
 cd FunFlow
 npm run setup
 npm test
