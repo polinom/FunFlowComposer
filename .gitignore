@@ -1,0 +1,10 @@
+node_modules/
+engine/dist/
+projects/
+__pycache__/
+.DS_Store
+.env
+*.log
+*.ses
+target/
+plugins/build/

@@ -1,0 +1,38 @@
+{
+  "name": "funflow",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "build": "node engine/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "music": "node cli/main.mjs",
+    "setup": "node cli/setup.mjs",
+    "mcp": "node cli/mcp.mjs",
+    "plugin": "bash plugins/build.sh"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "@opendaw/lib-box": "0.0.107",
+    "@opendaw/lib-dsp": "0.0.103",
+    "@opendaw/lib-fusion": "0.0.117",
+    "@opendaw/lib-runtime": "0.0.91",
+    "@opendaw/lib-std": "0.0.90",
+    "@opendaw/nam-wasm": "1.2.0",
+    "@opendaw/studio-adapters": "0.5.1",
+    "@opendaw/studio-boxes": "0.0.126",
+    "@opendaw/studio-core": "0.4.1",
+    "@opendaw/studio-core-wasm": "0.2.1",
+    "@opendaw/studio-scripting": "0.0.104",
+    "esbuild": "0.25.12",
+    "jszip": "3.10.1",
+    "onnxruntime-node": "1.30.0",
+    "spessasynth_core": "4.4.10",
+    "yjs": "13.6.27",
+    "zod": "^3.25.76"
+  }
+}
